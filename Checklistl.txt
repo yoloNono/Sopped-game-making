@@ -1,0 +1,27 @@
+------  GAME MAKING CHECK LIST  ------
+
+> Create Game Canvas - Finished
+
+> Create enemy health bars - Prototyped
+
+> Create Gun Upgrades - In Progress
+
+> Make Bullets Spawn From The Top Of The Gun
+
+> Create attack waves - Do this later after first game finished
+
+> Add Nuke upgrade to kill all enemies every so often
+
+> Make enemies shoot at you at a certain distance 
+ away periodically - Finished
+
+> Make bosses - Do this later after first game finished
+
+> Make Pixel Art for player and enemies
+
+> Make a boss that drops upgrades (Make the boss slower than the regular enemies)
+
+------ Add this maybe after finished first checklist ------
+
+> Make a spawn box around the players window so that enemies don't
+  spawn too far away because of how big the gameworld is
