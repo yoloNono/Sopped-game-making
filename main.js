@@ -1,4 +1,4 @@
-//Import What I need
+// Imports
 import { Sprites } from "./classes.js";
 import { Player } from "./classes.js";
 import { Enemy } from "./classes.js";
@@ -7,6 +7,8 @@ import { Heart } from "./classes.js";
 import { Range } from "./classes.js";
 import { Upgrade } from "./classes.js";
 
+
+// Variables
 const canvas = document.querySelector("canvas");
 export const c = canvas.getContext("2d");
 canvas.width = window.innerWidth;
@@ -38,6 +40,7 @@ let bullets = [];
 let enemyBullets = [];
 let medkits = [];
 
+// Game Objects
 const mouse = { x: 0, y: 0 };
 const healthBar = {
   x: canvas.width / 2 - 200 / 2,
@@ -209,6 +212,7 @@ let upgradeInt = setInterval(() => {
   }
 }, 1000);
 
+// Event Listeners
 document.addEventListener("keydown", (event) => {
   if (event.key === "w") player.direct.up = true;
   if (event.key === "s") player.direct.down = true;
@@ -232,14 +236,14 @@ document.addEventListener("mousemove", (event) => {
 });
 document.addEventListener("mousedown", (event) => {
   playerShooting = true;
-  if(healthBar.dead) location.reload();
+  // if(healthBar.dead) location.reload();
 });
 document.addEventListener("mouseup", (event) => {
   playerShooting = false;
 });
 
+// Functions
 function upgradeColor(){
-  //(upgrade.type);
   switch(upgrade.type){
     case 'Fast Fire':
       upgrade.color = 'orange';
@@ -293,7 +297,7 @@ function rcColl(rect, circ) {
 }
 
 function gameOver() {
-  if (healthBar.dead === 0) {
+  if (healthBar.dead === true) {
     clearInterval(addEnemies);
     clearInterval(addHealth);
     c.fillStyle = "red";
